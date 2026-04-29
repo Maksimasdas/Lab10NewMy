@@ -1,0 +1,14 @@
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\bin\Debug\net8.0\Lab10NewMy.exe
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\bin\Debug\net8.0\Lab10NewMy.deps.json
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\bin\Debug\net8.0\Lab10NewMy.runtimeconfig.json
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\bin\Debug\net8.0\Lab10NewMy.dll
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\bin\Debug\net8.0\Lab10NewMy.pdb
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.GeneratedMSBuildEditorConfig.editorconfig
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.AssemblyInfoInputs.cache
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.AssemblyInfo.cs
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.csproj.CoreCompileInputs.cache
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.dll
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\refint\Lab10NewMy.dll
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.pdb
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\Lab10NewMy.genruntimeconfig.cache
+D:\учеба\БГУИР\ОПЯС#\Lab10NewMy\Lab10NewMy\obj\Debug\net8.0\ref\Lab10NewMy.dll
